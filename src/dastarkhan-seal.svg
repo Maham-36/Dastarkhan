@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <title>Dastarkhan</title>
+  <defs>
+    <path id="seal" d="M38 6 Q50 -5 62 6 Q78 3 82 18 Q97 22 94 38 Q105 50 94 62 Q97 78 82 82 Q78 97 62 94 Q50 105 38 94 Q22 97 18 82 Q3 78 6 62 Q-5 50 6 38 Q3 22 18 18 Q22 3 38 6Z"/>
+  </defs>
+  <use href="#seal" fill="#004339"/>
+  <use href="#seal" transform="translate(5.5 5.5) scale(.89)" stroke="#edba3b" stroke-width="2.35"/>
+  <path d="M22 26 Q32 25 47 25 C69 25 80 34 80 49 C80 66 66 75 46 75 H22 V71 Q30 71 30 65 V35 Q30 30 22 30 Z
+           M42 30 V65 Q42 71 48 71 C60 71 67 62 67 50 C67 37 60 29 47 29 Z" fill="#faf9f6" fill-rule="evenodd"/>
+  <g fill="#edba3b">
+    <path d="M53 47 Q45 42 53 33 Q61 42 53 47Z
+             M52 55 C46 54 44 50 44 44 Q52 46 52 55Z M54 55 Q54 46 62 44 C62 50 60 54 54 55Z
+             M52 65 C46 64 44 60 44 54 Q52 56 52 65Z M54 65 Q54 56 62 54 C62 60 60 64 54 65Z"/>
+    <path d="M45 16 50 12 55 16 50 20ZM45 84 50 80 55 84 50 88Z"/>
+  </g>
+</svg>

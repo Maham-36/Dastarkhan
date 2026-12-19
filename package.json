@@ -1,0 +1,22 @@
+{
+  "name": "dastarkhan",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "node scripts/build.js",
+    "dev:demo": "vite --mode demo",
+    "build:demo": "node scripts/build.js --demo",
+    "check:github": "node scripts/check.js",
+    "test": "node --test scripts/demo.test.js"
+  },
+  "dependencies": {
+    "@fontsource/hind": "^5.3.1",
+    "@fontsource/newsreader": "^5.3.1",
+    "@supabase/supabase-js": "^2",
+    "lucide-react": "^0.545",
+    "react": "^19",
+    "react-dom": "^19",
+    "vite": "^7"
+  }
+}

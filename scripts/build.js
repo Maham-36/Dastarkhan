@@ -1,0 +1,10 @@
+import { build, resolveConfig } from "vite";
+import { checkBundle } from "./check.js";
+const demo = process.argv.includes("--demo");
+const mode = demo ? "demo" : "production";
+const config = await resolveConfig({ mode }, "build", mode, "production");
+const live = Boolean(JSON.parse(config.define.__PUBLIC_PROJECT__));
+await build({ mode });
+if (live) await build({ mode: "showcase" });
+checkBundle("dist", !live);
+if (live) checkBundle("dist/demo", true);

@@ -1,0 +1,1461 @@
+@import "@fontsource/newsreader/latin-500.css";
+@import "@fontsource/newsreader/latin-500-italic.css";
+@import "@fontsource/newsreader/latin-600.css";
+@import "@fontsource/hind/latin-400.css";
+@import "@fontsource/hind/latin-500.css";
+@import "@fontsource/hind/latin-600.css";
+@import "@fontsource/hind/latin-700.css";
+
+:root {
+  --bottle: #004339;
+  --terracotta: #a24429;
+  --cocoa: #502d21;
+  --rani: #933454;
+  --saffron: #edba3b;
+  --bazaar-ink: #182722;
+  --home-background: #e6efd9;
+  --paper: #faf9f6;
+  --rule: #d8d9d2;
+  --secondary: #545f59;
+  --head: "Newsreader", Georgia, serif;
+  --body: "Hind", Arial, sans-serif;
+  --flecks: url("data:image/svg+xml,%3Csvg viewBox='0 0 170 170' width='170' height='170' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.77' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23f)' opacity='.45'/%3E%3C/svg%3E");
+}
+.bazaar,
+.bazaarDialog,
+.bazaarNotice,
+.orderStamp {
+  font: 500 1rem/1.4 var(--body);
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1;
+  color: var(--bazaar-ink);
+}
+.bazaar {
+  min-height: 100dvh;
+  background: var(--home-background);
+  background-image:
+    linear-gradient(
+      color-mix(in srgb, var(--home-background) 95%, transparent) 0 100%
+    ),
+    var(--flecks);
+}
+.bazaar h1,
+.bazaar h2,
+.bazaar h3,
+.bazaarDialog h2,
+.bazaarDialog h3 {
+  font: 500 2rem/1.08 var(--head);
+  letter-spacing: -0.032em;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.bazaar button:hover {
+  color: var(--rani);
+}
+.bazaar :focus-visible,
+.bazaarDialog :focus-visible {
+  outline: 3px solid #007eaa;
+  outline-offset: 3px;
+  box-shadow: 0 0 0 3px white;
+}
+.bazaar button:active {
+  translate: 0 1px;
+}
+.paper {
+  position: relative;
+  isolation: isolate;
+}
+.paper:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: var(--flecks);
+  opacity: 0.45;
+  mix-blend-mode: multiply;
+  border-radius: inherit;
+}
+.marketWidth {
+  width: min(90%, 1180px);
+  margin: auto;
+}
+.marketHeader {
+  background: var(--paper);
+  border: 0;
+  border-bottom: 1px solid color-mix(in srgb, var(--bottle) 50%, var(--paper));
+  box-shadow:
+    0 3px var(--paper),
+    0 4px var(--rule);
+}
+.topLine,
+.marketBrand,
+.marketAccount,
+.placeButton,
+.demoSwitch,
+.bellButton,
+.foodTools,
+.kicker,
+.merchantLine,
+.walk,
+.money,
+.specialAction,
+.remaining,
+.ticketHead,
+.charityLine,
+.progressLine,
+.requestedTime,
+.ticketStub,
+.ticketPages,
+.foodHeading,
+.findFood,
+.findFood label,
+.foodTabs,
+.impact,
+.shopInfo,
+.snackFoot,
+.shopInfo span {
+  display: flex;
+  align-items: center;
+}
+.topLine {
+  min-height: 70px;
+  justify-content: space-between;
+  gap: 8px;
+}
+.marketBrand {
+  width: clamp(126px, 39vw, 206px);
+  min-width: 0;
+}
+.marketAccount {
+  flex-shrink: 0;
+  gap: clamp(7px, 2vw, 25px);
+}
+.placeButton,
+.demoSwitch,
+.bellButton,
+.tryDemo {
+  min-height: 42px;
+  font-size: 0.84rem;
+  gap: 3px;
+  color: var(--bottle);
+  font-weight: 500;
+}
+.placeButton span {
+  max-width: 66px;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+.demoSwitch span,
+.placeButton svg:first-child {
+  display: none;
+}
+.bellButton {
+  position: relative;
+  min-width: 29px;
+}
+.bellButton > span {
+  position: absolute;
+  right: -2px;
+  top: 2px;
+  background: var(--rani);
+  color: white;
+  border: 1px solid var(--paper);
+  font: 600 0.74rem/1rem var(--body);
+  width: 18px;
+  border-radius: 50%;
+}
+.bazaar nav {
+  z-index: 8;
+  background: var(--paper);
+  border-color: var(--rule);
+  box-shadow: 0 -3px 14px #1538260c;
+}
+.bazaar nav button {
+  color: #4e5d54;
+  width: 20%;
+  font: 600 0.81rem/1.2 var(--body);
+  gap: 4px;
+  height: 62px;
+  position: relative;
+}
+.bazaar nav button svg {
+  width: 21px;
+  height: 21px;
+}
+.bazaar nav .current {
+  color: var(--bottle);
+  font-weight: 700;
+}
+.bazaar nav .current svg {
+  fill: var(--saffron);
+  stroke-width: 2;
+}
+.bazaar nav .current:after {
+  content: "";
+  height: 2px;
+  width: 48%;
+  position: absolute;
+  top: 0;
+  background: var(--bottle);
+}
+.bazaar main {
+  padding: 23px 0 100px;
+}
+.sampleNotice {
+  color: var(--bottle);
+  font-size: 0.98rem;
+  margin-bottom: 10px;
+}
+@media (min-width: 500px) {
+  .placeButton svg:first-child,
+  .demoSwitch span {
+    display: block;
+  }
+
+  .placeButton,
+  .demoSwitch,
+  .tryDemo {
+    gap: 6px;
+    font-size: 1rem;
+  }
+  .demoSwitch span {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: #e0eae3;
+    font: 600 1rem/34px var(--body);
+  }
+}
+@media (min-width: 970px) {
+  .topLine {
+    min-height: 86px;
+  }
+  .marketBrand {
+    width: clamp(208px, 19.2vw, 248px);
+  }
+
+  .bazaar nav {
+    position: static;
+    gap: clamp(17px, 2.3vw, 38px);
+    background: none;
+    padding: 0;
+    box-shadow: none;
+    border: none;
+  }
+  .bazaar nav button {
+    flex-direction: row;
+    width: auto;
+    height: 55px;
+    font-size: 1.03rem;
+    font-weight: 500;
+    gap: 7px;
+  }
+  .bazaar nav button svg {
+    display: none;
+  }
+  .bazaar nav .current:after {
+    top: auto;
+    bottom: 9px;
+    width: 100%;
+    height: 2px;
+  }
+  .placeButton span {
+    max-width: 112px;
+  }
+  .marketAccount {
+    gap: 18px;
+  }
+  .placeButton {
+    border-right: 1px solid var(--rule);
+    padding-right: 18px;
+    min-height: 26px;
+  }
+  .bazaar main {
+    padding: 44px 0 65px;
+  }
+}
+@media (min-width: 970px) and (max-width: 1050px) {
+  .bazaar nav button {
+    font-size: 0.96rem;
+    gap: 4px;
+  }
+  .bazaar nav {
+    gap: 15px;
+  }
+  .marketAccount {
+    gap: 10px;
+  }
+  .demoSwitch span {
+    display: none;
+  }
+  .placeButton {
+    padding-right: 8px;
+  }
+}
+
+@media (max-width: 499px) {
+  .topLine {
+    min-height: 63px;
+  }
+  .marketAccount {
+    gap: 8px;
+  }
+  .placeButton,
+  .demoSwitch {
+    font-size: 0.84rem;
+    gap: 2px;
+  }
+}
+@media (max-width: 359px) {
+  .marketAccount {
+    gap: 5px;
+  }
+}
+
+/* Daily feature */
+.specialBoard {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: center;
+  gap: 23px;
+  margin-bottom: 19px;
+  padding-bottom: 26px;
+}
+.wheatRule {
+  position: absolute;
+  inset: auto 0 -9px;
+  display: flex;
+  align-items: center;
+  color: var(--terracotta);
+  pointer-events: none;
+}
+.wheatRule::before,
+.wheatRule::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: color-mix(in srgb, var(--terracotta) 50%, var(--paper));
+}
+.mainDish {
+  --mat: clamp(5px, 0.62vw, 8px);
+  position: relative;
+  padding: var(--mat);
+  border: 1px solid var(--terracotta);
+  width: 100%;
+  aspect-ratio: 1.56;
+  overflow: hidden;
+  background: var(--paper);
+}
+.mainDish img,
+.snackPicture img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.mainDish img {
+  --notch: clamp(8px, 1vw, 14px);
+  mask:
+    radial-gradient(
+        circle at 0 0,
+        transparent var(--notch),
+        black calc(var(--notch) + 1px)
+      )
+      0 0 / 52% 52% no-repeat,
+    radial-gradient(
+        circle at 100% 0,
+        transparent var(--notch),
+        black calc(var(--notch) + 1px)
+      )
+      100% 0 / 52% 52% no-repeat,
+    radial-gradient(
+        circle at 0 100%,
+        transparent var(--notch),
+        black calc(var(--notch) + 1px)
+      )
+      0 100% / 52% 52% no-repeat,
+    radial-gradient(
+        circle at 100% 100%,
+        transparent var(--notch),
+        black calc(var(--notch) + 1px)
+      )
+      100% 100% / 52% 52% no-repeat;
+}
+.mainDish::after {
+  content: "";
+  position: absolute;
+  inset: calc(var(--mat) - 2px);
+  pointer-events: none;
+  --stud: radial-gradient(circle closest-side, var(--terracotta) 80%, transparent);
+  background:
+    var(--stud) top left,
+    var(--stud) top right,
+    var(--stud) bottom left,
+    var(--stud) bottom right;
+  background-repeat: no-repeat;
+  background-size: clamp(5px, 0.5vw, 7px) clamp(5px, 0.5vw, 7px);
+}
+.snackPicture {
+  border-radius: 3px;
+}
+.specialCopy {
+  min-width: 0;
+}
+.kicker {
+  color: var(--rani);
+  gap: 8px;
+  font: 600 0.79rem/1.3 var(--body);
+  letter-spacing: 0.155em;
+  text-transform: uppercase;
+}
+.specialCopy .kicker {
+  color: var(--terracotta);
+  margin-bottom: 12px;
+}
+.specialBoard h2 {
+  font-size: clamp(2.7rem, 11.4vw, 3.8rem);
+  line-height: 1;
+  letter-spacing: -0.04em;
+  word-spacing: 0.04em;
+  margin: 0 0 4px;
+  color: var(--cocoa);
+}
+.specialBoard h2 em {
+  font-weight: 500;
+}
+.merchantLine {
+  font-size: 1rem;
+  line-height: 1.4;
+  gap: 4px 10px;
+  flex-wrap: wrap;
+}
+.merchantLine button,
+.shopInfo button {
+  text-align: left;
+  color: var(--bottle);
+  overflow-wrap: anywhere;
+  font-weight: 600;
+}
+.merchantLine button:hover,
+.shopInfo button:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.walk {
+  color: var(--secondary);
+  display: inline;
+  font-weight: 400;
+}
+.walk:before {
+  content: "·";
+  margin-right: 10px;
+}
+.dishNote {
+  max-width: 38ch;
+  text-wrap: pretty;
+  color: #444f49;
+  font: 400 1.02rem/1.5 var(--body);
+  margin: 12px 0 0;
+}
+.money {
+  flex-wrap: wrap;
+  gap: 0 10px;
+  font-size: 0.97rem;
+  color: var(--secondary);
+  font-weight: 400;
+  line-height: 1.4;
+  align-items: baseline;
+}
+.specialCopy .money {
+  margin: 13px 0 16px;
+}
+.money strong {
+  font-size: 1.63rem;
+  line-height: 1.3;
+  font-weight: 600;
+  color: var(--bottle);
+  white-space: nowrap;
+}
+.money del {
+  margin: 0;
+  color: #636860;
+  font-size: inherit;
+  white-space: nowrap;
+  text-decoration-thickness: 1px;
+}
+.perUnit {
+  overflow-wrap: anywhere;
+  margin-left: -4px;
+}
+.bargain {
+  font-weight: 600;
+  color: var(--terracotta);
+  white-space: nowrap;
+}
+.specialAction {
+  flex-wrap: wrap;
+  gap: 12px 20px;
+}
+.actionInk,
+.ticketAction {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: 8px 19px;
+  gap: 18px;
+  border-radius: 3px;
+  background: var(--bottle);
+  color: white;
+  font: 600 1.02rem/1.3 var(--body);
+  transition: background 0.18s;
+}
+.bazaar .actionInk:hover {
+  background: #002e28;
+  color: white;
+}
+.remaining {
+  gap: 6px;
+  font-size: 0.95rem;
+  color: var(--secondary);
+  line-height: 1.25;
+  font-weight: 500;
+}
+.remaining.urgent {
+  color: var(--rani);
+}
+.steam {
+  width: 22px;
+  stroke: currentColor;
+  stroke-width: 6;
+  overflow: visible;
+  margin-bottom: 2px;
+}
+.steam path {
+  animation: waft 3.4s ease-in-out infinite;
+}
+.steam path:nth-child(2) {
+  animation-delay: -1.2s;
+}
+.steam path:nth-child(3) {
+  animation-delay: -2.3s;
+}
+@keyframes waft {
+  0%,
+  100% {
+    opacity: 0.18;
+    translate: 0 6px;
+  }
+  50% {
+    opacity: 0.9;
+    translate: 3px -4px;
+  }
+}
+@media (max-width: 379px) {
+  .actionInk {
+    padding-inline: 14px;
+    gap: 10px;
+  }
+  .remaining {
+    font-size: 0.87rem;
+  }
+  .specialAction {
+    gap: 12px;
+  }
+}
+@media (min-width: 700px) {
+  .specialBoard {
+    grid-template-columns: 1.16fr 1fr;
+    gap: 4.5%;
+    padding-bottom: 38px;
+    margin-bottom: 34px;
+  }
+  .mainDish {
+    min-height: 100%;
+    aspect-ratio: 1.5;
+  }
+  .mainDish img {
+    position: absolute;
+    inset: var(--mat);
+    width: calc(100% - 2 * var(--mat));
+    height: calc(100% - 2 * var(--mat));
+  }
+  .specialBoard h2 {
+    font-size: clamp(2.55rem, 5.35vw, 4.5rem);
+  }
+  .specialCopy .kicker {
+    margin-bottom: 18px;
+  }
+  .specialAction {
+    gap: 14px;
+  }
+}
+@media (min-width: 930px) {
+  .specialBoard {
+    grid-template-columns: 1.49fr 1fr;
+    gap: 5.7%;
+    padding-bottom: clamp(42px, 3.85vw, 56px);
+    margin-bottom: 39px;
+  }
+  .specialBoard h2 {
+    margin-bottom: 8px;
+  }
+  .merchantLine {
+    font-size: 1.08rem;
+  }
+  .specialCopy .kicker {
+    font-size: 0.83rem;
+    margin-bottom: 23px;
+  }
+  .dishNote {
+    font-size: 1.12rem;
+    margin-top: 19px;
+    max-width: 37ch;
+  }
+  .specialCopy .money {
+    margin: 23px 0 22px;
+    font-size: 1.04rem;
+    gap: 0 13px;
+  }
+  .specialCopy .money strong {
+    font-size: 1.85rem;
+  }
+  .actionInk {
+    min-height: 50px;
+    padding-inline: 24px;
+    gap: 24px;
+    font-size: 1.09rem;
+  }
+  .specialAction {
+    gap: clamp(18px, 2.1vw, 32px);
+  }
+  .remaining {
+    font-size: 1rem;
+    gap: 7px;
+  }
+}
+/* NGO pledge stubs */
+.requestTicket {
+  --ticket: #f6edeb;
+  background: var(--ticket);
+  color: #46132b;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 15px 24px 19px;
+  mask:
+    radial-gradient(circle at 0 50%, #0000 4px, #000 4.8px) 0 0 / 52% 14px
+      repeat-y,
+    radial-gradient(circle at 100% 50%, #0000 4px, #000 4.8px) 100% 0 / 52% 14px
+      repeat-y;
+}
+.requestTicket:before {
+  content: "";
+  inset: 6px 10px;
+  position: absolute;
+  border: 1px solid #dfbfbe;
+  pointer-events: none;
+}
+.ticketHead,
+.ticketStub {
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.ticketHead {
+  color: var(--rani);
+  margin: 7px 0 13px;
+}
+
+.requestTicket h2 {
+  font-size: clamp(1.8rem, 3vw, 2.35rem);
+  color: #48132a;
+  margin: 2px 0 5px;
+}
+.charityLine,
+.requestedTime {
+  font-size: 0.96rem;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+.charityLine button {
+  overflow-wrap: anywhere;
+}
+.progressLine {
+  flex: 1;
+  gap: 14px;
+  margin: 7px 0;
+  min-height: 69px;
+  font-size: 0.92rem;
+  line-height: 1.4;
+  color: #56172f;
+}
+.progressLine strong {
+  font-size: 1.5rem;
+  color: var(--rani);
+  line-height: 1;
+}
+.progressLine strong span {
+  font-size: 1rem;
+  color: #56172f;
+}
+.rotiStack {
+  width: min(38%, 126px);
+}
+.stillNeeded {
+  display: block;
+  font-size: 1rem;
+  font-weight: 600;
+}
+.requestedTime {
+  font-size: 0.93rem;
+  gap: 7px;
+  padding-bottom: 11px;
+}
+.ticketStub {
+  border-top: 1px dashed #c69197;
+  padding: 14px 0 3px;
+}
+.ticketPages {
+  gap: 5px;
+  font-size: 0.84rem;
+  color: #72143c;
+}
+.ticketPages button,
+.railArrow {
+  border: 1px solid #cf889c;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+}
+.ticketPages button:hover {
+  background: white;
+}
+.ticketAction {
+  color: white;
+  background: var(--rani);
+
+  font-size: 0.94rem;
+  padding-inline: 14px;
+  gap: 8px;
+}
+.bazaar .ticketAction:hover {
+  background: #780439;
+  color: white;
+}
+@media (min-width: 1150px) {
+  .requestTicket {
+    padding: 18px 29px 22px;
+  }
+  .ticketAction {
+    font-size: 1rem;
+    padding-inline: 17px;
+    gap: 14px;
+  }
+  .progressLine {
+    gap: 19px;
+  }
+  .progressLine strong {
+    font-size: 1.6rem;
+  }
+  .ticketPages {
+    gap: 7px;
+  }
+  .ticketPages button {
+    height: 33px;
+    width: 33px;
+  }
+}
+
+.community {
+  margin-top: 52px;
+}
+@media (min-width: 680px) {
+  .community .requestTicket {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    column-gap: 24px;
+    padding: 22px 35px;
+  }
+  .community .ticketHead {
+    margin: 0 0 10px;
+  }
+  .community .requestedTime {
+    padding-bottom: 0;
+    margin-top: 4px;
+  }
+  .community .progressLine {
+    grid-area: 1/2 / span 4/3;
+    justify-content: center;
+  }
+  .community .ticketStub {
+    grid-column: 1/-1;
+    margin-top: 12px;
+    padding-top: 14px;
+  }
+}
+@media (min-width: 930px) {
+  .community .requestTicket {
+    grid-template-columns: 1fr 1.12fr minmax(194px, 0.78fr);
+    padding: 35px 5%;
+    column-gap: 24px;
+  }
+  .community .progressLine {
+    justify-content: center;
+  }
+  .community .ticketStub {
+    grid-area: 1/3 / span 4/4;
+    flex-direction: column;
+    justify-content: center;
+    gap: 17px;
+    margin: 0;
+    padding: 0 0 0 20px;
+    border-top: none;
+    border-left: 1px dashed #cc8096;
+  }
+  .community .ticketPages {
+    gap: 12px;
+  }
+}
+.shopSection {
+  margin-top: 54px;
+}
+.shopSection h2 {
+  color: var(--bazaar-ink);
+  font-size: clamp(1.9rem, 3vw, 2.4rem);
+}
+/* Local shop signs */
+.shopBazaar {
+  position: relative;
+  margin: 25px 0 21px;
+}
+.shopRail {
+  display: flex;
+  overflow: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  gap: 13px;
+  padding: 0 1px 5px;
+}
+.shopRail button {
+  flex: none;
+  width: 128px;
+  scroll-snap-align: start;
+  position: relative;
+  transition: transform 0.17s;
+  transform-origin: 50% top;
+}
+.shopRail button:hover {
+  transform: rotate(-2deg);
+}
+.shopRail button:focus-visible {
+  outline-offset: -3px;
+}
+.signPlate {
+  position: relative;
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  --paint: #f1f2ec;
+  --trim: #698176;
+  --letter: var(--bottle);
+}
+
+.signPlate svg {
+  width: 100%;
+}
+.signLetters {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: absolute;
+  justify-content: center;
+  line-height: 1.02;
+  top: 16%;
+  bottom: 19%;
+  color: var(--letter, #fff8e5);
+  font: 600 1.14rem/1 var(--head);
+  letter-spacing: -0.02em;
+  width: 71%;
+  overflow: hidden;
+}
+.signLetters span {
+  max-width: 100%;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  padding-bottom: 1px;
+}
+.signLetters span + span {
+  font: 600 0.65em/1.1 var(--body);
+  text-transform: uppercase;
+  letter-spacing: 0.105em;
+  margin-top: 3px;
+}
+.signLetters.tight span:first-child {
+  font-size: 0.86em;
+}
+.shopRail button:hover .signPlate {
+  --paint: var(--bottle);
+  --trim: #dfbf78;
+  --letter: white;
+}
+.railArrow {
+  position: absolute;
+  top: calc(50% - 20px);
+  background: var(--paper);
+  box-shadow: 0 1px 4px #1d160e20;
+  color: var(--bottle);
+  border-color: #adaca0;
+  width: 35px;
+  height: 35px;
+}
+.railNext {
+  right: -11px;
+}
+.railPrev {
+  left: -11px;
+}
+@media (min-width: 760px) {
+  .shopBazaar {
+    margin: 22px 0 24px;
+  }
+  .shopRail {
+    gap: 28px;
+  }
+  .shopRail button {
+    width: max(150px, calc((100% - 140px) / 6));
+  }
+  .signLetters {
+    font-size: clamp(1.26rem, 1.57vw, 1.43rem);
+  }
+  .railNext {
+    right: -17px;
+  }
+  .railPrev {
+    left: -17px;
+  }
+}
+
+/* Search, sort, and filters */
+.foodTools {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+.foodHeading h1 {
+  font-size: clamp(1.65rem, 7.85vw, 2.2rem);
+  line-height: 1;
+  padding-top: 0.16em;
+}
+.findFood {
+  gap: 7px;
+  justify-content: flex-end;
+}
+.findFood label,
+.findFood button {
+  height: 40px;
+  gap: 8px;
+  color: var(--secondary);
+}
+.findFood label {
+  display: none;
+  min-width: 0;
+  flex: 1;
+  border-bottom: 1px solid #afb8ae;
+}
+.findFood label:focus-within {
+  border-bottom: 2px solid var(--bottle);
+}
+.findFood input {
+  min-width: 0;
+  width: 100%;
+  height: 100%;
+  padding: 3px 0 0;
+  outline: 0;
+  border: none;
+  background: transparent;
+  color: var(--bazaar-ink);
+  font-weight: 400;
+}
+.findFood input:focus-visible {
+  outline: 0;
+  box-shadow: none;
+}
+.findFood input::placeholder {
+  color: #555f59;
+}
+.findFood button {
+  min-width: 38px;
+  font-size: 1rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+.findFood button.sorted {
+  color: var(--rani);
+}
+.findFood button span {
+  display: none;
+}
+.foodTabs {
+  grid-column: 1/-1;
+  gap: 8px;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--rule);
+}
+.foodTabs button {
+  min-height: 40px;
+  color: var(--secondary);
+  font-weight: 500;
+  font-size: clamp(0.86rem, 3.94vw, 1.01rem);
+  padding: 3px 0 7px;
+  white-space: nowrap;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+}
+.foodTabs button[aria-pressed="true"] {
+  border-color: var(--bottle);
+  color: var(--bottle);
+  font-weight: 600;
+}
+@media (max-width: 699px) {
+  .searching .foodHeading {
+    position: absolute;
+    clip-path: inset(50%);
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+  .searching .findFood {
+    grid-column: 1/-1;
+  }
+  .searching .findFood label {
+    display: flex;
+  }
+  .searching .findFood label svg {
+    display: none;
+  }
+}
+@media (min-width: 540px) {
+  .foodTabs {
+    gap: 28px;
+    justify-content: flex-start;
+  }
+}
+@media (min-width: 700px) {
+  .foodTools {
+    grid-template-columns: 1fr minmax(294px, 37%);
+    gap: 16px;
+    margin-bottom: 25px;
+  }
+  .foodHeading h1 {
+    font-size: clamp(2rem, 3.2vw, 2.5rem);
+  }
+  .findFood {
+    gap: 20px;
+  }
+  .findFood .mobileSearch {
+    display: none;
+  }
+  .findFood label,
+  .findFood button span {
+    display: flex;
+  }
+}
+@media (min-width: 1050px) {
+  .foodTools {
+    grid-template-columns: auto 1fr minmax(295px, 28%);
+    gap: clamp(32px, 4vw, 64px);
+    margin-bottom: 30px;
+  }
+  .foodTabs {
+    grid-area: 1/2;
+    border: 0;
+    gap: clamp(20px, 1.9vw, 32px);
+  }
+  .foodTabs button {
+    padding: 6px 0 4px;
+    min-height: 32px;
+    margin: 0;
+  }
+  .findFood {
+    grid-column: 3;
+  }
+}
+
+/* Three close-by offers at a time. Filtered results use the whole page. */
+.nearby {
+  position: relative;
+}
+.bazaarList,
+.dealsRail {
+  --listing-gap: 24px;
+  display: grid;
+  gap: 42px var(--listing-gap);
+  grid-template-columns: minmax(0, 1fr);
+}
+.dealsRail {
+  grid-template-columns: none;
+  grid-auto-flow: column;
+  grid-auto-columns: 100%;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  padding-block: 4px;
+  margin-block: -4px;
+}
+.dealsRail .snackCard {
+  scroll-snap-align: start;
+}
+.dealsRail button:focus-visible {
+  outline-offset: -3px;
+}
+.railArrow.dealPrev,
+.railArrow.dealNext {
+  top: calc(clamp(178px, 54vw, 285px) / 2 - 16px);
+  width: 38px;
+  height: 38px;
+  border-color: var(--rule);
+}
+.railArrow.dealPrev {
+  left: -13px;
+}
+.railArrow.dealNext {
+  right: -13px;
+}
+.snackCard {
+  min-width: 0;
+}
+.snackPicture {
+  display: block;
+  width: 100%;
+  height: clamp(178px, 54vw, 285px);
+  overflow: hidden;
+  background: #ebe9e2;
+}
+.snackPicture img {
+  transition: transform 0.3s ease-out;
+}
+.snackPicture:hover img {
+  transform: scale(1.025);
+}
+.snackBody {
+  padding: 13px 0 0;
+}
+.dishTitle {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  align-items: center;
+}
+.snackBody h3 {
+  color: var(--cocoa);
+  font-size: 1.68rem;
+  margin-top: 5px;
+  line-height: 1.08;
+}
+.snackBody h3 button {
+  font-weight: 500;
+  display: block;
+  text-align: left;
+  letter-spacing: inherit;
+}
+.snackBody .heart {
+  position: static;
+  flex: none;
+  width: 36px;
+  height: 36px;
+  color: #40584e;
+  background: none;
+  box-shadow: none;
+}
+.snackBody .heart:has(svg[fill="currentColor"]),
+.bazaarDialog .heart:has(svg[fill="currentColor"]) {
+  color: var(--rani);
+}
+.shopInfo {
+  flex-wrap: wrap;
+  gap: 6px;
+  color: var(--secondary);
+  margin-top: 1px;
+  font-size: 0.97rem;
+  font-weight: 400;
+}
+.shopInfo button {
+  font-weight: 500;
+}
+.shopInfo .starRating {
+  margin-left: auto;
+  gap: 4px;
+  font-size: 0.91rem;
+  padding-right: 6px;
+}
+.starRating svg {
+  color: #916214;
+  fill: var(--saffron);
+}
+.snackBody .money {
+  margin-top: 10px;
+  gap: 1px 9px;
+  font-size: 0.93rem;
+}
+.snackBody .money strong {
+  font-size: 1.32rem;
+}
+.snackFoot {
+  gap: 6px;
+  flex-wrap: wrap;
+  color: var(--secondary);
+  font-weight: 400;
+  font-size: 0.95rem;
+  margin-top: 4px;
+}
+.snackFoot svg {
+  margin-bottom: 2px;
+}
+@media (min-width: 620px) {
+  .bazaarList {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .dealsRail {
+    grid-auto-columns: calc((100% - var(--listing-gap)) / 2);
+  }
+  .snackPicture {
+    height: clamp(178px, 27vw, 270px);
+  }
+  .railArrow.dealPrev,
+  .railArrow.dealNext {
+    top: calc(clamp(178px, 27vw, 270px) / 2 - 16px);
+  }
+  .railArrow.dealPrev {
+    left: -19px;
+  }
+  .railArrow.dealNext {
+    right: -19px;
+  }
+}
+@media (min-width: 980px) {
+  .bazaarList,
+  .dealsRail {
+    --listing-gap: clamp(26px, 2.65vw, 40px);
+  }
+  .bazaarList {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .dealsRail {
+    grid-auto-columns: calc((100% - var(--listing-gap) * 2) / 3);
+  }
+  .snackBody h3 {
+    font-size: clamp(1.5rem, 2.1vw, 1.83rem);
+  }
+  .snackPicture {
+    height: min(18.1vw, 236px);
+  }
+  .railArrow.dealPrev,
+  .railArrow.dealNext {
+    top: calc(min(18.1vw, 236px) / 2 - 16px);
+  }
+}
+.impact {
+  justify-content: center;
+  margin-top: 40px;
+  padding-top: 28px;
+  border-top: 1px solid var(--rule);
+  gap: 7px;
+  color: var(--bottle);
+  font-size: 1rem;
+}
+.impact svg {
+  color: var(--bottle);
+}
+.quietMarket {
+  text-align: center;
+  padding: 45px 0 80px;
+  color: var(--bottle);
+}
+.quietMarket .bowl {
+  width: 95px;
+  transform: rotate(-6deg);
+  margin-bottom: 20px;
+}
+/* Shared marketplace dialogs */
+.bazaarDialog {
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  --muted: #485a51;
+  --border: var(--rule);
+}
+.bazaarDialog > div {
+  padding-top: 56px;
+}
+.bazaarDialog .close {
+  background: var(--bottle);
+  color: white;
+  width: 34px;
+  height: 34px;
+}
+.bazaarDialog .badge {
+  background: var(--terracotta);
+  color: white;
+  border-radius: 3px;
+}
+.bazaarDialog .detail:has(.price) h3 {
+  color: var(--cocoa);
+}
+.bazaarDialog .badge.green,
+.bazaarDialog .primary.donate {
+  background: var(--rani);
+  color: white;
+}
+.bazaarDialog .primary {
+  background: var(--bottle);
+  border-radius: 6px;
+}
+.bazaarDialog h3 {
+  font-size: 1.7rem;
+  margin: 9px 0;
+}
+.bazaarDialog h3 button {
+  font-weight: 400;
+}
+.bazaarDialog .price,
+.bazaarDialog .need strong {
+  color: var(--bottle);
+}
+.bazaarDialog .demoBar {
+  background: transparent;
+  flex-direction: column;
+  border: none;
+  padding: 0;
+  margin: 0 0 16px;
+  align-items: stretch;
+}
+.bazaarDialog .demoBar strong {
+  font: 500 2rem/1.2 var(--head);
+  color: var(--bottle);
+}
+.bazaarDialog .demoBar label {
+  order: initial;
+  display: block;
+  margin: 0;
+}
+.bazaarDialog .demoBar select {
+  width: 100%;
+  max-width: none;
+  margin-top: 6px;
+  border-radius: 6px;
+  color: var(--bazaar-ink);
+  font-family: var(--body);
+  font-size: 1rem;
+}
+.bazaarDialog .demoBar a,
+.bazaarDialog .demoBar button {
+  color: var(--rani);
+}
+.bazaarDialog .row:hover,
+.bazaarDialog .name:hover {
+  color: var(--rani);
+}
+.bazaarNotice,
+.orderStamp {
+  z-index: 10;
+  background: var(--bottle);
+  color: white;
+  border-radius: 7px;
+  text-align: center;
+  max-width: 92%;
+  width: max-content;
+}
+.orderStamp {
+  animation: stamp 0.4s ease-out;
+  outline: 1px dashed var(--saffron);
+  outline-offset: -5px;
+  padding: 16px 20px;
+}
+@keyframes stamp {
+  from {
+    scale: 1.25;
+    rotate: -5deg;
+    opacity: 0;
+  }
+  to {
+    scale: 1;
+    rotate: 0deg;
+    opacity: 1;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .bazaar *,
+  .bazaarDialog *,
+  .orderStamp {
+    transition: none !important;
+    animation: none !important;
+    scroll-behavior: auto !important;
+  }
+  .shopRail button:hover,
+  .snackPicture:hover img {
+    transform: none;
+  }
+}
+
+.figures {
+  font-family: var(--body);
+  font-variant-numeric: tabular-nums;
+}
+.figures > span {
+  display: inline-block;
+  inline-size: 0.56em;
+  text-align: center;
+  font-size: inherit;
+}
+.bazaar del .figures > span,
+.bazaarDialog del .figures > span {
+  text-decoration: line-through;
+}
+
+@media (max-width: 569px) {
+  .shopBazaar {
+    margin: 22px 0 16px;
+  }
+  .community .requestTicket {
+    padding: 13px 23px 15px;
+  }
+  .community .ticketHead {
+    margin: 5px 0 8px;
+  }
+  .community .progressLine {
+    margin: 4px 0;
+    min-height: 58px;
+  }
+  .community .requestedTime {
+    padding-bottom: 7px;
+  }
+  .community .ticketStub {
+    padding-top: 10px;
+  }
+  .community .rotiStack {
+    max-width: 106px;
+  }
+}
+@media (max-width: 379px) {
+  .community .ticketAction {
+    padding-inline: 9px;
+    gap: 5px;
+    font-size: 0.9rem;
+  }
+  .community .ticketPages {
+    gap: 4px;
+  }
+}
+
+.bazaar :is(.walk, .charityLine, .shopInfo button) {
+  overflow-wrap: anywhere;
+}

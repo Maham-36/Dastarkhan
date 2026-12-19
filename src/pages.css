@@ -1,0 +1,388 @@
+/* The same paper, ink and type are used for all account and community pages. */
+.pages,
+.bazaarDialog {
+  --text: var(--bazaar-ink);
+  --muted: var(--secondary);
+  --border: #cad1c4;
+  --red: var(--bottle);
+  --green: var(--rani);
+  accent-color: var(--bottle);
+}
+.pages section {
+  background: var(--paper);
+  color: var(--bazaar-ink);
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  padding: clamp(18px, 3vw, 38px);
+  max-width: 800px;
+  box-shadow: none;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.pages h1 {
+  font-size: clamp(2rem, 4.5vw, 3.25rem);
+  letter-spacing: -0.045em;
+}
+.pages h2 {
+  font-size: clamp(1.65rem, 3vw, 2.1rem);
+}
+.pages h3 {
+  font-size: 1.52rem;
+}
+.pages section > h2,
+.pages section > h1 {
+  margin-bottom: 20px;
+}
+.pages section > :last-child {
+  margin-bottom: 0;
+}
+.pages .line {
+  flex-wrap: wrap;
+}
+.pages .line > :first-child {
+  min-width: 0;
+}
+.pages p {
+  font-weight: 400;
+  margin: 8px 0;
+}
+.pages button,
+.pages summary {
+  color: var(--bottle);
+}
+.pages .name {
+  font-size: 1.01rem;
+  font-weight: 600;
+  text-align: left;
+}
+.pages .muted {
+  color: var(--secondary);
+}
+.pages button:hover,
+.pages summary:hover,
+.bazaarDialog button:hover {
+  color: var(--rani);
+}
+.pages .primary,
+.bazaarDialog .primary,
+.bazaarDialog .close:hover,
+.pages .primary:hover,
+.bazaarDialog .primary:hover {
+  color: white;
+  background: var(--bottle);
+}
+.pages .primary,
+.bazaarDialog .primary {
+  border-radius: 3px;
+  padding: 12px 20px;
+}
+.pages .primary:hover,
+.bazaarDialog .primary:hover {
+  background: #00352e;
+}
+.pages .actions button {
+  border-radius: 3px;
+  color: var(--bottle);
+  padding: 8px 13px;
+  background: transparent;
+  border: 1px solid #a8b8af;
+}
+.pages .actions button:hover {
+  background: var(--bottle);
+  color: white;
+}
+.pages .demoLink {
+  color: var(--rani);
+}
+.pages .heart {
+  box-shadow: none;
+  background: transparent;
+}
+.pages .heart:has(svg[fill="currentColor"]) {
+  color: var(--rani);
+}
+.pages .row,
+.pages details {
+  margin: 0;
+  padding: 19px 0;
+}
+.pages section > .row:last-child {
+  padding-bottom: 0;
+}
+.pages section.auth {
+  max-width: 560px;
+}
+.pages form input:not([type="checkbox"]),
+.pages select,
+.bazaarDialog form input:not([type="checkbox"]),
+.bazaarDialog select {
+  border: 1px solid #849489;
+  border-radius: 3px;
+  background-color: white;
+  color: var(--bazaar-ink);
+  font-weight: 400;
+  min-width: 0;
+}
+.pages form input::placeholder {
+  color: var(--secondary);
+}
+.pages input[type="checkbox"] {
+  height: 17px;
+  width: 17px;
+  vertical-align: middle;
+}
+.pages select,
+.bazaarDialog select {
+  padding-right: 38px;
+}
+.bazaarDialog::backdrop {
+  background: #0c261f80;
+}
+.bazaarDialog .detail .photo {
+  border-radius: 3px;
+}
+.bazaarDialog .detail .name {
+  color: var(--bottle);
+  font-size: 1rem;
+}
+.bazaarDialog .detail p {
+  font-weight: 400;
+}
+.bazaarDialog .close:hover {
+  color: var(--saffron);
+}
+.bazaarDialog .row {
+  margin-top: 0;
+}
+.bazaarDialog h2 {
+  margin-bottom: 18px;
+}
+.pages .profileLead,
+.pages .inbox,
+.pages .newsPage {
+  background: transparent;
+  border: 0;
+  padding: 8px 0 0;
+}
+.pages .profileLead {
+  max-width: none;
+  margin-bottom: 28px;
+  border-bottom: 1px solid #97afa1;
+  border-radius: 0;
+  padding-bottom: 12px;
+}
+.profileLead .line {
+  margin-bottom: 4px;
+}
+.profileLead .impact {
+  margin: 10px 0 0;
+  justify-content: flex-start;
+  padding: 0;
+  border: 0;
+}
+.profileLead details {
+  border: 0;
+  padding: 12px 0 4px;
+}
+.profileColumns {
+  display: grid;
+  gap: 22px;
+  align-items: start;
+}
+.profileColumns section {
+  width: 100%;
+  margin: 0;
+  max-width: none;
+}
+.profileColumns .favorites .line {
+  border-top: 1px solid var(--border);
+  padding-top: 8px;
+  margin: 8px 0;
+}
+.profileColumns .orderTitle {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+}
+.orderTitle strong {
+  font: 500 1.5rem/1.1 var(--head);
+  letter-spacing: -0.02em;
+}
+.orderTitle b {
+  white-space: nowrap;
+  color: var(--bottle);
+  font-size: 1.15rem;
+}
+.pickupRow .activeOrder {
+  color: var(--rani);
+  font-weight: 600;
+}
+.pickupRow .name {
+  margin-top: 10px;
+}
+.pages .pickupRow p {
+  margin: 0;
+  color: var(--secondary);
+}
+.pages .pickupCode {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-top: 14px;
+  padding: 12px 15px;
+  color: var(--bottle);
+  background: var(--home-background);
+  font: 500 1rem/1.4 var(--body);
+  letter-spacing: 0;
+}
+.pickupCode strong {
+  font-size: 1.34rem;
+  letter-spacing: 0.1em;
+}
+.pages .inbox,
+.pages .newsPage {
+  max-width: 870px;
+}
+.pages .inbox h1,
+.pages .newsPage h1 {
+  margin-bottom: 28px;
+}
+.newsPage .row,
+.roomLink {
+  border-top: 1px solid #97afa1;
+  width: 100%;
+  display: grid;
+  text-align: left;
+  gap: 6px 22px;
+}
+.newsPage .row {
+  padding: 24px 0;
+  grid-template-columns: 1fr;
+}
+.newsPage .row time {
+  color: var(--bottle);
+  font-weight: 600;
+}
+.newsPage .row time small {
+  margin-left: 12px;
+  font-weight: 400;
+}
+.newsPage .row p {
+  font-size: clamp(1.03rem, 1.5vw, 1.2rem);
+  margin: 0;
+  line-height: 1.55;
+}
+.newsPage .row button {
+  justify-self: start;
+  margin-top: 6px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.roomLink {
+  grid-template-columns: clamp(48px, 7vw, 78px) 1fr auto;
+  align-items: center;
+  gap: clamp(12px, 2vw, 25px);
+  padding: 19px 0;
+}
+.roomLink img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 2px;
+}
+.roomLink strong {
+  display: block;
+  font: 500 clamp(1.36rem, 2.1vw, 1.78rem)/1.1 var(--head);
+  letter-spacing: -0.03em;
+}
+.roomLink span span {
+  display: block;
+  margin-top: 4px;
+  font-weight: 400;
+  color: var(--secondary);
+}
+.roomLink small {
+  font-size: 0.9rem;
+  font-weight: 400;
+}
+.pages .allRooms {
+  margin: 0 0 22px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.inbox .thread {
+  max-height: 44dvh;
+  margin: 15px 0;
+  border-block: 1px solid #97afa1;
+  padding: 13px 0;
+}
+.inbox .bubble {
+  background: var(--paper);
+  border-radius: 3px 12px 12px 12px;
+  padding: 14px 17px;
+}
+.inbox .bubble.mine {
+  background: #cee1c8;
+  border-radius: 12px 3px 12px 12px;
+}
+.inbox .bubble p {
+  margin: 0 0 8px;
+}
+.inbox .bubble small {
+  color: #3e5148;
+}
+.inbox .bubble .line {
+  gap: 8px;
+}
+.inbox .compose {
+  margin: 18px 0;
+}
+.inbox form.compose input[name="body"] {
+  margin: 0;
+  border-radius: 3px;
+}
+@media (min-width: 650px) {
+  .newsPage .row {
+    grid-template-columns: 170px minmax(0, 1fr);
+    padding: 30px 0;
+  }
+  .newsPage .row time small {
+    display: block;
+    margin: 3px 0 0;
+  }
+  .newsPage .row button {
+    grid-column: 2;
+  }
+}
+@media (min-width: 850px) {
+  .profileColumns {
+    grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
+    gap: 30px;
+  }
+  .profileColumns section:first-child {
+    grid-row: span 2;
+  }
+}
+@media (max-width: 480px) {
+  .pages section:not(.profileLead, .newsPage, .inbox) {
+    padding: 18px;
+  }
+  .pages .actions {
+    gap: 8px;
+  }
+  .pages .actions button {
+    padding-inline: 10px;
+  }
+  .pages .profileLead .line {
+    gap: 9px;
+  }
+  .pages .profileLead h1 {
+    font-size: 1.95rem;
+  }
+  .roomLink small {
+    font-size: 0.78rem;
+  }
+}
